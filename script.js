@@ -1,0 +1,1 @@
+function calculateBudget(){let i=parseFloat(document.getElementById("income").value);let e=parseFloat(document.getElementById("expenses").value);let r=i-e;alert("Remaining: $"+r);}

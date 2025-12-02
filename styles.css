@@ -1,0 +1,6 @@
+body{margin:0;font-family:Segoe UI;background:#f3f3f7;}
+header{background:#0039a6;color:white;padding:25px;text-align:center;}
+nav{background:#0a2d6b;padding:10px;text-align:center;}
+nav a{color:white;margin:0 12px;text-decoration:none;}
+section{padding:35px;max-width:900px;margin:auto;}
+h2{color:#0039a6;}
